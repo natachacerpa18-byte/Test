@@ -1,2 +1,1 @@
-# Test
-Prompt
+# ventas-tech-db
